@@ -154,12 +154,14 @@ Custom Educational CPU Architecture
 Port-based I/O communication
 
 📁 Project Structure
+``` text
+
 📦 Dual-CPU-Microprocessor
  ┣ 📜 UnnamedCircuit88.pbs   # Control, fault detection, heartbeat, DAC
  ┣ 📜 cpu1.mc8   # Control, fault detection, heartbeat, DAC
  ┣ 📜 cpu2.mc8   # Monitoring, watchdog, fail-safe logic
  ┣ 📜 README.md  # Project documentation
-
+```
 🎓 Course Information
 
 Developed as part of a Microprocessors / Microcontroller Systems course.
